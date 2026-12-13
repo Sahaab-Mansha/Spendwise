@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# SpendWise local data – never commit financial data or secrets
+data/
+*.db
+*.sqlite
+*.sqlite3
+.streamlit/secrets.toml
+.env
+!.env.example
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

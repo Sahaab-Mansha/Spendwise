@@ -1,0 +1,29 @@
+[server]
+maxUploadSize = 15
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#1b64be"
+backgroundColor = "#f6f8fb"
+secondaryBackgroundColor = "#eef2f8"
+textColor = "#191919"
+borderColor = "#e3e8ef"
+font = "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif"
+headingFontWeights = [700, 650, 600]
+baseRadius = "0.6rem"
+showSidebarBorder = true
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+
+[theme.sidebar]
+backgroundColor = "#0f1b2d"
+secondaryBackgroundColor = "#17263d"
+textColor = "#e6edf7"
+primaryColor = "#6aabf1"
+borderColor = "#22344f"
